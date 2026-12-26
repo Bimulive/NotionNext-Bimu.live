@@ -20,7 +20,7 @@ const CONFIG = {
   HEO_COLOR_TEXT: '#111827',
   HEO_COLOR_TEXT_SECONDARY: '#4b5563',
 
-  HEO_SITE_CREATE_TIME: '2016-03-14', // 建站日期，用于计算网站运行的第几天
+  HEO_SITE_CREATE_TIME: '2017-08-03', // 建站日期，用于计算网站运行的第几天
 
   // 首页顶部通知条滚动内容，如不需要可以留空 []
   HEO_NOTICE_BAR: [
@@ -35,19 +35,19 @@ const CONFIG = {
   HEO_HERO_BODY_REVERSE: false,
 
   // 英雄区(首页顶部大卡)
-  HEO_HERO_TITLE_1: '分享直播',
-  HEO_HERO_TITLE_2: '相关的一切',
-  HEO_HERO_TITLE_3: 'bimu.live',
+  HEO_HERO_TITLE_1: '来啦？',
+  HEO_HERO_TITLE_2: '请上座~',
+  HEO_HERO_TITLE_3: 'Bimu.live',
   HEO_HERO_TITLE_4: '比木TV',
   HEO_HERO_TITLE_5: '让你少走弯路、少花冤枉钱',
-  HEO_HERO_TITLE_LINK: 'https://bimu.live',
+  HEO_HERO_TITLE_LINK: 'https://bimu.live/about',
   // 英雄区遮罩文字
   HEO_HERO_COVER_TITLE: '随机内容',
 
   // 英雄区显示三个置顶分类
-  HEO_HERO_CATEGORY_1: { title: '入门', url: '/tag/必看精选' },
-  HEO_HERO_CATEGORY_2: { title: '进阶', url: '/tag/热门文章' },
-  HEO_HERO_CATEGORY_3: { title: '常见问题', url: '/tag/实用教程' },
+  HEO_HERO_CATEGORY_1: { title: '独家干货', url: '/tag/独家干货' },
+  HEO_HERO_CATEGORY_2: { title: '0基础系列', url: '/tag/0基础系列' },
+  HEO_HERO_CATEGORY_3: { title: 'OBS教程', url: '/tag/OBS' },
 
   // 英雄区右侧推荐文章标签, 例如 [推荐] , 最多六篇文章; 若留空白''，则推荐最近更新文章
   HEO_HERO_RECOMMEND_POST_TAG: '推荐',
@@ -60,23 +60,23 @@ const CONFIG = {
   // 右侧个人资料卡牌欢迎语，点击可自动切换
   HEO_INFOCARD_GREETINGS: [
     '你好！我是',
-    '🔍 分享与热心帮助',
-    '🤝 专修交互与设计',
-    '🏃 脚踏实地行动派',
-    '🏠 智能家居小能手',
-    '🤖️ 数码科技爱好者',
-    '🧱 团队小组发动机'
+    '🔍 数码分享与答疑',
+    '🤝 专注体验与设计',
+    '🏃 注重实操行动派',
+    '🏠 智能设备折腾家',
+    '🤖 数码科技探索者',
+    '🧱 团队协作推动者'
   ],
 
   // 个人资料底部按钮
   HEO_INFO_CARD_URL1: '/about',
   HEO_INFO_CARD_ICON1: 'fas fa-user',
-  HEO_INFO_CARD_URL2: 'https://github.com/tangly1024',
+  HEO_INFO_CARD_URL2: 'https://space.bilibili.com/38343840',
   HEO_INFO_CARD_ICON2: 'fab fa-github',
   HEO_INFO_CARD_ICON_ORCID: 'fab fa-orcid',
   HEO_INFO_CARD_ICON_CSDN: 'fab fa-csdn',
   HEO_INFO_CARD_ICON_JUEJIN: 'fab fa-juejin',
-  HEO_INFO_CARD_URL3: 'https://www.tangly1024.com',
+  HEO_INFO_CARD_URL3: 'https://www.youtube.com/channel/UCuMPEHOc60_bi6ys6YoY2AA',
   HEO_INFO_CARD_TEXT3: '了解更多',
 
   // 用户技能图标
@@ -139,7 +139,7 @@ const CONFIG = {
     }
   ],
 
-  HEO_SOCIAL_CARD: true, // 是否显示右侧，点击加入社群按钮
+  HEO_SOCIAL_CARD: false, // 是否显示右侧，点击加入社群按钮
   HEO_SOCIAL_CARD_TITLE_1: '交流频道',
   HEO_SOCIAL_CARD_TITLE_2: '加入我们的社群讨论分享',
   HEO_SOCIAL_CARD_TITLE_3: '点击加入社群',
